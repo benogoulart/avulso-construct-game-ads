@@ -1,5 +1,5 @@
 <p align="center"><strong>avulso-construct-game-ads</strong></p>
-<p align="center"><sub>Projeto de jogo no Construct 3 (ADS) - importado do Google Drive.</sub></p>
+<p align="center"><sub>Projeto de jogo no Construct 3 (ADS_Game).</sub></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Origem-Google%20Drive-4285F4?style=flat&logo=googledrive&logoColor=white" alt="Importado do Google Drive">
   <img src="https://img.shields.io/badge/Construct-3-00A3E0?style=flat" alt="Construct 3">
@@ -10,24 +10,24 @@
 ---
 
 ## Sobre
-Projeto de jogo criado no Construct 3 ("ADS_Game"). Separado do "drive-avulsos" por assunto.
+Projeto de jogo no Construct 3 (ADS_Game). Importado do Google Drive e separado do repositorio "drive-avulsos" por assunto.
 
 ## Tecnologias
 | Tecnologia | Detalhe |
 |---|---|
-| Construct 3 | Engine/projeto |
+| Construct 3 | Stack principal |
 
 ## Como executar
 ```text
-Abra a pasta/projeto no Construct 3 (project.c3proj).
+Abra o project.c3proj no Construct 3.
 ```
 
 ## Estrutura
-- `project.c3proj` + `layouts/`, `eventSheets/`, `objectTypes/`, etc.
+- `project.c3proj`, `layouts/`, `eventSheets/`, `objectTypes/`
 
 ## Contexto
 - **Origem:** Importado do Google Drive (avulsos)
-- **Tipo:** Projeto de estudo
+- **Tipo:** Projeto/estudo
 
-## Licença
-Este repositório está sob a licença [MIT](LICENSE).
+## Licenca
+Este repositorio esta sob a licenca [MIT](LICENSE).
